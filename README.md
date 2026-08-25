@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22095715.svg)](https://doi.org/10.5281/zenodo.22095715)
 
 # 偏元数学 Day 8 系列 · Lean 4 形式化验证
 
@@ -38,7 +38,7 @@
 | Day8-02 哈希（双哈希一致） | `3c654e7a165f4c5a52a2d3265716adec91965d77cb30ba52955ae1567bc52955` |
 | Day8-03 哈希（双哈希一致） | `966f94055a6b6a99a8a968576101089cd82a022f89cb5741614fafd1af04f131` |
 | 验证时间 | 2026-08-25 |
-| DOI | 待 Zenodo 发布后回填 |
+| DOI | DOI: 10.5281/zenodo.22095715 |
 
 ## 文件说明
 
